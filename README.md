@@ -15,13 +15,13 @@ A **dbt cookbook** for SQL transformations, models, and tests on Postgres. Patte
 
 ## Repository role and status
 
-**Status:** Active, public — first pattern pass written (design-only, gate 1 target; runtime validation pending). The table below lists what is written; no pattern has been runtime-validated yet.
+**Status:** Active, public — four design-stage repository examples; none has a repository-level runtime test. The historical fleet demo's 3/3 model-test result is separate evidence and does not validate these cookbook examples. This repository has no GitHub Actions workflow; its local layout test checks files, license text, and documented paths only.
 
 **What this repository is:** dbt patterns — see the table below.
 
 **What it contributes:** Part of the ZQM Computing geospatial portfolio. The umbrella index for the series is [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
-**Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
+**Standing:** This repository is maintained independently. No repository-specific CI workflow is configured; run the local layout test explicitly. Neither that test nor the historical fleet demo establishes production readiness or validates all four documented patterns.
 
 ## Who this is for
 
