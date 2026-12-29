@@ -94,7 +94,7 @@ The DuckDB target is the documented default; the Postgres target is a gated vari
 - **Orchestration:** [Prefect cookbook](https://github.com/ZQM-Computing/prefect-cookbook) covers scheduling patterns; no deployment relationship is established.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
-## More from this series
+### More from this series
 
 - [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
 - [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
