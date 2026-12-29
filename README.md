@@ -41,7 +41,7 @@ Analytics engineers who transform warehouse tables with versioned SQL.
 
 All four project examples remain design-only, and the repository has no GitHub Actions workflow. Pattern 01 documents a DuckDB-first `dbt debug` command, but the dbt-duckdb adapter version and exact output remain unverified. Review [pattern 01](examples/01-project-setup/README.md) before trying it in a disposable project. Preserve the existing warning that `python -m dbt` is invalid and that BOM-less UTF-8 files are required for the documented PowerShell/Postgres path. Do not point the Postgres target at a shared database or modify `pg_hba.conf` to bypass authentication. No runtime-validated quickstart is established.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
@@ -66,16 +66,6 @@ dbt-cookbook/
 
 - First pattern pass: complete (all 4 patterns, design-only).
 - Next: gate-3 runtime validation against the fleet's dbt installs.
-
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
-- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
-- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
 
 ## Validation
 
@@ -104,9 +94,19 @@ The DuckDB target is the documented default; the Postgres target is a gated vari
 - **Orchestration:** [Prefect cookbook](https://github.com/ZQM-Computing/prefect-cookbook) covers scheduling patterns; no deployment relationship is established.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
+- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
+- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet versions are dbt Core 1.12.6 and dbt-postgres 1.11.0; the dbt-duckdb adapter version remains unconfirmed. There is no Actions workflow. Run the local layout test explicitly and retain the design-only status until the exact DuckDB and Postgres profiles are exercised on disposable targets.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
