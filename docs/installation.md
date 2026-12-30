@@ -22,7 +22,7 @@ Windows PowerShell:
 py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install "dbt-core==1.12.6" "dbt-postgres==1.11.0"
+python -m pip install -r requirements-postgres.txt
 dbt --version
 ```
 
