@@ -29,6 +29,10 @@ A **dbt cookbook** for SQL transformations, models, and tests on Postgres. Patte
 
 Analytics engineers who transform warehouse tables with versioned SQL.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - dbt Core 1.12.6 + dbt-postgres 1.11.0
