@@ -1,0 +1,3 @@
+# Disposable PostgreSQL profile dependencies for the documented dbt path
+dbt-core==1.12.6
+dbt-postgres==1.11.0
